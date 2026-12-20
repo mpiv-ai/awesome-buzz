@@ -56,6 +56,7 @@ The in-tree YAML-as-code automation engine.
 
 - [crates/buzz-workflow/src/lib.rs](https://github.com/block/buzz/blob/main/crates/buzz-workflow/src/lib.rs) - Workflow engine module overview: channel-scoped automations, sequential execution, template resolution.
 - [crates/buzz-workflow/src/schema.rs](https://github.com/block/buzz/blob/main/crates/buzz-workflow/src/schema.rs) - YAML/JSON definition schema: 4 trigger types, 7 action types, and a worked incident-triage example.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Deployment & Ops
 
